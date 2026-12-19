@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # confidential-inkling-2-small
 
 vLLM image for [Inkling 2 Small](https://huggingface.co/thinkingmachines/Inkling-2-Small)
